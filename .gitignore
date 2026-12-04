@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+__debug_bin*
+memory-card-game
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
